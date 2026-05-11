@@ -1,4 +1,4 @@
-# gohack
+# ICSE
 
 Online hackathon that will run for 48 hours, starting 10/05/2026 at 10:00 AM and concluding on 11/05/2026 at 11:00 AM.
 
@@ -40,4 +40,3 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
